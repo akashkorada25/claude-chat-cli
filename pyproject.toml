@@ -1,0 +1,21 @@
+[project]
+name = "claude-chat-cli"
+version = "0.1.0"
+description = "A terminal chat app powered by Anthropic Claude"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.40.0",
+    "python-dotenv>=1.0.0",
+    "rich>=13.0.0",
+]
+
+[project.scripts]
+claude-chat = "claude_chat_cli.main:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
